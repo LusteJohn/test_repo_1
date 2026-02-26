@@ -6,69 +6,325 @@
   <title>Dummy Portfolio | Full Stack Developer</title>
 
   <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
   <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
 
-  <header class="header">
+  <!-- Navigation -->
+  <header class="header" id="header">
     <nav class="container nav">
-      <h1 class="logo">DUMMY</h1>
+      <h1 class="logo">
+        <span class="logo-bracket">&lt;</span>
+        DUMMY
+        <span class="logo-bracket">/&gt;</span>
+      </h1>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
     </nav>
   </header>
 
-  <section class="hero">
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-particles"></div>
     <div class="container hero-content">
-      <h2>Hello, I'm <span>Dummy Portfolio</span></h2>
-      <p>Full Stack Developer specializing in Laravel & System Development</p>
-      <a href="#contact" class="btn-primary">Hire Me</a>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <p class="section-text">
-        I build secure and scalable web applications using Laravel, PHP OOP, and JavaScript.
-        I specialize in system development including QR-based attendance monitoring,
-        CRUD systems, and management platforms.
-      </p>
-    </div>
-  </section>
-
-  <section id="projects" class="section bg-light">
-    <div class="container">
-      <h2 class="section-title">Projects</h2>
-
-      <div class="projects-grid">
-        <div class="card">
-          <h3>Student Attendance Monitoring System</h3>
-          <p>QR Code based attendance with Admin and Faculty dashboard using OOP PHP.</p>
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Dummy Portfolio</h1>
+        <h2 class="hero-title">
+          <span class="typing-text">Full Stack Developer</span>
+        </h2>
+        <p class="hero-description">
+          Crafting elegant solutions with Laravel, PHP OOP, and JavaScript.
+          Specializing in scalable web applications and system development.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-envelope"></i> Get In Touch
+          </a>
+          <a href="#projects" class="btn btn-secondary">
+            <i class="fas fa-briefcase"></i> View Work
+          </a>
         </div>
+        <div class="hero-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="avatar-container">
+          <div class="avatar-circle"></div>
+          <div class="avatar-icon">
+            <i class="fas fa-code"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
 
-        <div class="card">
-          <h3>Library Inventory System</h3>
-          <p>Book and student management system with borrowing and tracking features.</p>
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Get To Know</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <p class="highlight-text">
+            I'm a passionate Full Stack Developer with expertise in building 
+            secure, scalable, and user-friendly web applications.
+          </p>
+          <p>
+            With a strong foundation in Laravel, PHP OOP, and modern JavaScript frameworks,
+            I specialize in creating comprehensive system solutions including QR-based 
+            attendance monitoring, CRUD applications, and management platforms.
+          </p>
+          <p>
+            My approach combines clean code practices with innovative problem-solving 
+            to deliver exceptional digital experiences that meet real-world needs.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">3+</div>
+              <div class="stat-label">Years Exp</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="section">
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
     <div class="container">
-      <h2 class="section-title">Contact</h2>
-      <p>Email: example@example.com</p>
+      <div class="section-header">
+        <span class="section-subtitle">What I Do</span>
+        <h2 class="section-title">Skills & Expertise</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-laravel"></i>
+          </div>
+          <h3>Laravel Development</h3>
+          <p>Expert in building robust web applications with Laravel framework, MVC architecture, and RESTful APIs.</p>
+          <div class="skill-tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">MVC</span>
+            <span class="tag">REST API</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-php"></i>
+          </div>
+          <h3>PHP & OOP</h3>
+          <p>Proficient in object-oriented programming, design patterns, and building scalable PHP applications.</p>
+          <div class="skill-tags">
+            <span class="tag">PHP</span>
+            <span class="tag">OOP</span>
+            <span class="tag">Design Patterns</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-js"></i>
+          </div>
+          <h3>JavaScript & Frontend</h3>
+          <p>Creating dynamic and responsive interfaces using modern JavaScript, CSS3, and frontend frameworks.</p>
+          <div class="skill-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Responsive</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>Database Design</h3>
+          <p>Experienced in MySQL database design, optimization, and implementing efficient data structures.</p>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Optimization</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon">
+              <i class="fas fa-qrcode"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Student Attendance Monitoring System</h3>
+          <p>QR Code based attendance system with comprehensive Admin and Faculty dashboards. Built with OOP PHP for efficient student tracking and reporting.</p>
+          <div class="project-tags">
+            <span class="tag">PHP OOP</span>
+            <span class="tag">QR Code</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon">
+              <i class="fas fa-book"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Library Inventory System</h3>
+          <p>Complete book and student management platform with borrowing, tracking, and return features. Includes advanced search and reporting capabilities.</p>
+          <div class="project-tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">CRUD</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">API</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>E-Commerce Platform</h3>
+          <p>Full-featured online shopping system with payment integration, inventory management, and order tracking functionality.</p>
+          <div class="project-tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">Stripe</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">Redis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Let's Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Email</h4>
+              <a href="mailto:example@example.com">example@example.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Phone</h4>
+              <a href="tel:+1234567890">+1 (234) 567-890</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Location</h4>
+              <p>Your City, Country</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
   <footer class="footer">
-    <p>© 2026 Dummy Portfolio. All rights reserved.</p>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h2><span class="logo-bracket">&lt;</span>DUMMY<span class="logo-bracket">/&gt;</span></h2>
+          <p>Building the future, one line of code at a time.</p>
+        </div>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Dummy Portfolio. All rights reserved.</p>
+      </div>
+    </div>
   </footer>
 
   <script type="module" src="/src/main.js"></script>
